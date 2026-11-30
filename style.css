@@ -1,0 +1,396 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #450000;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #780707;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#site-logo {
+  width: 60px;
+  height: 60px;
+}
+
+#site-title {
+  margin: 0;
+  font-size: 24px;
+  color: #5e0606;
+}
+
+#site-tagline {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #666666;
+}
+
+.header-extra {
+  font-size: 13px;
+  color: #555555;
+}
+
+.btn-login,
+.btn-register {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-left: 6px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.btn-login {
+  border: 1px solid #5e0606;
+  color: #5e0606;
+}
+
+.btn-register {
+  background-color: #5e0606;
+  color: #ffffff;
+}
+
+/* Menu Navigasi */
+#top-menu {
+  background-color: #5e0606;
+}
+
+#top-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 20px;
+  display: flex;
+}
+
+#top-menu li {
+  position: relative;
+}
+
+#top-menu a {
+  display: block;
+  padding: 12px 16px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+#top-menu a:hover {
+  background-color: ##5e0606;
+  text-decoration: none;
+}
+
+#top-menu .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  min-width: 150px;
+  padding: 0;
+  flex-direction: column;
+  z-index: 10;
+}
+
+#top-menu .submenu a {
+  color: #222222;
+  padding: 9px 14px;
+}
+
+#top-menu .submenu a:hover {
+  background-color: #eef4ff;
+  color: #5e0606;
+}
+
+#top-menu li:hover .submenu {
+  display: flex;
+}
+
+/* Layout Utama: Konten Kiri & Sidebar Kanan */
+#wrapper {
+  width: 90%;
+  max-width: 1140px;
+  margin: 20px auto;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+#content {
+  flex: 3;
+}
+
+#sidebar {
+  flex: 1;
+}
+
+#breadcrumb {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 8px 14px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+/* Artikel & Bagian Konten */
+.post,
+#gallery,
+#comments {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.post-header h2 {
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+.post-meta {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 15px;
+}
+
+article figure {
+  margin: 15px 0;
+}
+
+article figure img {
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: 12px;
+  color: #666666;
+  margin-top: 5px;
+}
+
+blockquote {
+  background-color: #f0f5ff;
+  border-left: 4px solid ##5e0606;
+  padding: 10px 15px;
+  margin: 15px 0;
+}
+
+pre {
+  background-color: #222222;
+  color: #f8f8f8;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+code {
+  font-family: Consolas, monospace;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid #cccccc;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #5e0606;
+  color: #ffffff;
+}
+
+#latest-posts .post {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+#latest-posts .post img {
+  width: 170px;
+  height: auto;
+}
+
+.post-summary h3 {
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.gallery-grid figure {
+  margin: 0;
+  border: 1px solid #e5e5e5;
+  padding: 8px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+}
+
+/* Form Komentar */
+fieldset {
+  border: 1px solid #cccccc;
+  padding: 15px;
+}
+
+#comments input[type="text"],
+#comments input[type="email"],
+#comments select,
+#comments textarea {
+  width: 100%;
+  padding: 7px;
+  margin-top: 4px;
+  border: 1px solid #bbbbbb;
+  box-sizing: border-box;
+}
+
+#comments button {
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.widget {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 15px;
+  margin-bottom: 18px;
+}
+
+.widget-title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #5e0606;
+  font-size: 16px;
+}
+
+.widget ul,
+.widget ol {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.widget li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.widget input[type="search"],
+.widget input[type="email"] {
+  width: 100%;
+  padding: 7px;
+  margin-bottom: 8px;
+  border: 1px solid #bbbbbb;
+  box-sizing: border-box;
+}
+
+.widget button {
+  padding: 7px 12px;
+  background-color: #5e0606;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.widget-about img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.widget-tags a {
+  display: inline-block;
+  background-color: #eef4ff;
+  padding: 3px 8px;
+  margin: 2px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.widget-ad img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Footer */
+#site-footer {
+  background-color: #222222;
+  color: #dddddd;
+  padding: 25px 20px 15px;
+  margin-top: 25px;
+}
+
+.footer-columns {
+  max-width: 1140px;
+  margin: 0 auto 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.footer-col {
+  flex: 1;
+}
+
+.footer-col h4 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.footer-col a {
+  color: #d20000;
+}
+
+.footer-bottom {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-top: 12px;
+  border-top: 1px solid #450000;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
